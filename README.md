@@ -1,6 +1,6 @@
 <div align="center">
 
-# José de Jesús Flores Rojas
+# José de Jesús Flores
 
 Robotics & Telecommunications Engineering student at UDLAP.<br>
 
