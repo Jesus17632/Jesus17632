@@ -15,8 +15,8 @@
   <a href="mailto:jesusflores.tech@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="./cv_technical_en.pdf" target="_blank">
-    <img src="https://github.com/Jesus17632/Jesus17632/blob/main/curriculum.pdf"/>
+    <a href="https://github.com/Jesus17632/Jesus17632/blob/main/curriculum.pdf" target="_blank">
+    <img src="https://img.shields.io/badge/Download_Resume-24292e?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"/>
   </a>
 </div>
 
