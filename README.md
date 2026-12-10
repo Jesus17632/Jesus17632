@@ -47,11 +47,16 @@ Robotics & Telecommunications Engineering student at UDLAP.
 <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino"/>
 <img src="https://img.shields.io/badge/Arduino_UNO_Q-006468?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino UNO Q"/>
 <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32"/>
+<img src="https://img.shields.io/badge/3D_Printing-1F2328?style=for-the-badge&logo=prusa&logoColor=FA6831" alt="3D Printing"/>
 
 **Infrastructure**<br>
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
 <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian"/>
 <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
+<img src="https://img.shields.io/badge/Linux_Mint-87CF3E?style=for-the-badge&logo=linuxmint&logoColor=white" alt="Linux Mint"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+
+<br>
+<sub>Daily driver: Linux Mint · Sway</sub>
 
 </div>
