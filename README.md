@@ -21,6 +21,10 @@ Robotics & Telecommunications Engineering student at UDLAP.
 - **AutoModelCar**: Autonomous navigation software for the Torneo Mexicano de Robótica (TMR), built with ROS 2, Gazebo and computer vision.
 - **Homelab**: Self-hosted Debian server running services in Docker containers.
 
+### Teams & Leadership
+- **Member**, STEM UDLAP Representative Team
+- **Alumni**, Aztroid (FIRST Tech Challenge)
+
 ### Awards
 
 - **2nd Place**, Hackathon 2026: Intelligent Systems for Chlorination and Water Quality Monitoring
