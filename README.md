@@ -2,9 +2,9 @@
 
 # José de Jesús Flores
 
-Robotics & Telecommunications Engineering student at UDLAP.<br>
+Robotics & Telecommunications Engineering student at UDLAP.
 
-<a href="https://www.linkedin.com/in/jesus-flores-rojas/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/jose-de-jesus-flores/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:jesusflores.tech@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/Jesus17632/Jesus17632/blob/main/curriculum.pdf"><img src="https://img.shields.io/badge/Resume-24292F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/></a>
 
@@ -38,12 +38,14 @@ Robotics & Telecommunications Engineering student at UDLAP.<br>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
 <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
 
 **Robotics & Embedded**<br>
 <img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2"/>
 <img src="https://img.shields.io/badge/micro--ROS-3B5998?style=for-the-badge&logo=ros&logoColor=white" alt="micro-ROS"/>
 <img src="https://img.shields.io/badge/Gazebo-F58113?style=for-the-badge&logo=ros&logoColor=white" alt="Gazebo"/>
 <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino"/>
+<img src="https://img.shields.io/badge/Arduino_UNO_Q-006468?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino UNO Q"/>
 <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32"/>
 
 **Infrastructure**<br>
