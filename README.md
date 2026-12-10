@@ -1,6 +1,6 @@
 <div align="center">
 
-## Robotics & Telecommunications Engineering Student @ UDLAP
+## Robotics & Telecommunications Engineering
 
 <a href="https://www.linkedin.com/in/jose-de-jesus-flores/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:jesusflores.tech@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
