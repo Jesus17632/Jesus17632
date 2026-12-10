@@ -5,9 +5,11 @@
 Robotics & Telecommunications Engineering student at UDLAP.<br>
 I enjoy writing software that ends up moving something in the real world.
 
-<a href="https://www.linkedin.com/in/jesus-flores-rojas/"><img src="https://img.shields.io/badge/LinkedIn-1f2328?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
-<a href="mailto:jesusflores.tech@gmail.com"><img src="https://img.shields.io/badge/Email-1f2328?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email"/></a>
-<a href="https://github.com/Jesus17632/Jesus17632/blob/main/curriculum.pdf"><img src="https://img.shields.io/badge/Resume-1f2328?style=flat-square&logo=readthedocs&logoColor=8CA1AF" alt="Resume"/></a>
+<a href="https://www.linkedin.com/in/jesus-flores-rojas/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="16"/> LinkedIn</a>
+&nbsp;·&nbsp;
+<a href="mailto:jesusflores.tech@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="16"/> Email</a>
+&nbsp;·&nbsp;
+<a href="https://github.com/Jesus17632/Jesus17632/blob/main/curriculum.pdf"><img src="https://cdn.simpleicons.org/readthedocs/8CA1AF" width="16"/> Resume</a>
 
 </div>
 
@@ -32,24 +34,24 @@ I enjoy writing software that ends up moving something in the real world.
 
 ### Stack
 
-<div align="center">
-
-**Languages**<br>
-<img src="https://img.shields.io/badge/C%2B%2B-1f2328?style=flat-square&logo=cplusplus&logoColor=00599C" alt="C++"/>
-<img src="https://img.shields.io/badge/Python-1f2328?style=flat-square&logo=python&logoColor=3776AB" alt="Python"/>
-<img src="https://img.shields.io/badge/Dart-1f2328?style=flat-square&logo=dart&logoColor=0175C2" alt="Dart"/>
-<img src="https://img.shields.io/badge/Flutter-1f2328?style=flat-square&logo=flutter&logoColor=02569B" alt="Flutter"/>
-
-**Robotics & Infrastructure**<br>
-<img src="https://img.shields.io/badge/ROS_2-1f2328?style=flat-square&logo=ros&logoColor=22A7F0" alt="ROS 2"/>
-<img src="https://img.shields.io/badge/micro--ROS-1f2328?style=flat-square&logo=ros&logoColor=22A7F0" alt="micro-ROS"/>
-<img src="https://img.shields.io/badge/Gazebo-1f2328?style=flat-square&logo=ros&logoColor=F58113" alt="Gazebo"/>
-<img src="https://img.shields.io/badge/Linux-1f2328?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux"/>
-<img src="https://img.shields.io/badge/Docker-1f2328?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker"/>
-<img src="https://img.shields.io/badge/Arduino-1f2328?style=flat-square&logo=arduino&logoColor=00979D" alt="Arduino"/>
-<img src="https://img.shields.io/badge/ESP32-1f2328?style=flat-square&logo=espressif&logoColor=E7352C" alt="ESP32"/>
-
-</div>
+<table align="center">
+  <tr>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/cplusplus/00599C" width="40"/><br><sub>C++</sub></td>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/python/3776AB" width="40"/><br><sub>Python</sub></td>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/dart/0175C2" width="40"/><br><sub>Dart</sub></td>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/flutter/02569B" width="40"/><br><sub>Flutter</sub></td>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/linux/FCC624" width="40"/><br><sub>Linux</sub></td>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/docker/2496ED" width="40"/><br><sub>Docker</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/ros/22A7F0" width="40"/><br><sub>ROS 2</sub></td>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/ros/7FC8F8" width="40"/><br><sub>micro-ROS</sub></td>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/ros/F58113" width="40"/><br><sub>Gazebo</sub></td>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/arduino/00979D" width="40"/><br><sub>Arduino</sub></td>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/espressif/E7352C" width="40"/><br><sub>ESP32</sub></td>
+    <td align="center" width="90"><img src="https://cdn.simpleicons.org/debian/A81D33" width="40"/><br><sub>Debian</sub></td>
+  </tr>
+</table>
 
 ---
 
