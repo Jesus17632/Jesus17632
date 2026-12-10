@@ -57,6 +57,6 @@ Robotics & Telecommunications Engineering student at UDLAP.
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
 
 <br>
-<sub>Daily driver: Linux Mint · Sway</sub>
+<sub>Daily driver: Sway</sub>
 
 </div>
