@@ -3,13 +3,10 @@
 # José de Jesús Flores Rojas
 
 Robotics & Telecommunications Engineering student at UDLAP.<br>
-I enjoy writing software that ends up moving something in the real world.
 
-<a href="https://www.linkedin.com/in/jesus-flores-rojas/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="16"/> LinkedIn</a>
-&nbsp;·&nbsp;
-<a href="mailto:jesusflores.tech@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="16"/> Email</a>
-&nbsp;·&nbsp;
-<a href="https://github.com/Jesus17632/Jesus17632/blob/main/curriculum.pdf"><img src="https://cdn.simpleicons.org/readthedocs/8CA1AF" width="16"/> Resume</a>
+<a href="https://www.linkedin.com/in/jesus-flores-rojas/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:jesusflores.tech@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/Jesus17632/Jesus17632/blob/main/curriculum.pdf"><img src="https://img.shields.io/badge/Resume-24292F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/></a>
 
 </div>
 
@@ -34,29 +31,24 @@ I enjoy writing software that ends up moving something in the real world.
 
 ### Stack
 
-<table align="center">
-  <tr>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/cplusplus/00599C" width="40"/><br><sub>C++</sub></td>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/python/3776AB" width="40"/><br><sub>Python</sub></td>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/dart/0175C2" width="40"/><br><sub>Dart</sub></td>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/flutter/02569B" width="40"/><br><sub>Flutter</sub></td>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/linux/FCC624" width="40"/><br><sub>Linux</sub></td>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/docker/2496ED" width="40"/><br><sub>Docker</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/ros/22A7F0" width="40"/><br><sub>ROS 2</sub></td>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/ros/7FC8F8" width="40"/><br><sub>micro-ROS</sub></td>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/ros/F58113" width="40"/><br><sub>Gazebo</sub></td>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/arduino/00979D" width="40"/><br><sub>Arduino</sub></td>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/espressif/E7352C" width="40"/><br><sub>ESP32</sub></td>
-    <td align="center" width="90"><img src="https://cdn.simpleicons.org/debian/A81D33" width="40"/><br><sub>Debian</sub></td>
-  </tr>
-</table>
-
----
-
-### 📈 GitHub Stats
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Jesus17632&show_icons=true&theme=transparent&hide_border=true&title_color=00599C&icon_color=00599C" alt="Jesus17632's GitHub Stats" width="450"/>
+
+**Languages & Frameworks**<br>
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+
+**Robotics & Embedded**<br>
+<img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2"/>
+<img src="https://img.shields.io/badge/micro--ROS-3B5998?style=for-the-badge&logo=ros&logoColor=white" alt="micro-ROS"/>
+<img src="https://img.shields.io/badge/Gazebo-F58113?style=for-the-badge&logo=ros&logoColor=white" alt="Gazebo"/>
+<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino"/>
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32"/>
+
+**Infrastructure**<br>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+<img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+
 </div>
