@@ -55,7 +55,7 @@
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
 <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian"/>
 <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
-<img src="https://img.shields.io/badge/Arch_Linux-2F3338?style=for-the-badge&logo=archlinux&logoColor=1793D1" alt="Arch Linux"/>
+<img src="https://img.shields.io/badge/Arch_Linux-2F3338?style=for-the-badge&logo=archlinux&logoColor=1793D1" alt="Arch"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
 
 <br>
